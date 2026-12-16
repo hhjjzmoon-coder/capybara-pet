@@ -10,8 +10,8 @@
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
-| Windows 10/11 (x64) | `水豚桌宠-win-1.0.0.zip` | 解压整个文件夹后双击 `水豚桌宠.exe` |
-| macOS 12+ (Intel) | `水豚桌宠 1.0.0.dmg` | 拖入「应用程序」即可 |
+| Windows 10/11 (x64) | `capybara-pet-win-1.0.0.zip` | 解压整个文件夹后双击 `水豚桌宠.exe` |
+| macOS 12+ (Intel) | `capybara-pet-macos-1.0.0.dmg` | 拖入「应用程序」即可 |
 
 > ⚠️ 本程序由个人开发者制作，未购买代码签名证书。
 > - Windows 首次运行若提示「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」。
@@ -27,7 +27,7 @@
 
 ## Windows 使用方法
 
-1. 下载 `水豚桌宠-win-1.0.0.zip` 并**完整解压**（不要只拷 exe，旁边的 dll / resources 是运行必需的）
+1. 下载 `capybara-pet-win-1.0.0.zip` 并**完整解压**（不要只拷 exe，旁边的 dll / resources 是运行必需的）
 2. 双击 `水豚桌宠.exe`
 3. 右键桌宠打开完整菜单；双击托盘图标可显示/隐藏
 4. 设置保存在 `%APPDATA%\capybara-pet-win\`，删除该文件夹即恢复出厂设置
