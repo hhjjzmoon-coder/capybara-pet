@@ -6,7 +6,9 @@
 
 ## 下载
 
-前往 [Releases](https://github.com/hhjjzmoon-coder/capybara-pet/releases/latest) 下载：
+**Windows 10/11 推荐：** [从 Microsoft Store 免费安装](https://apps.microsoft.com/detail/9P1Z610ZVF64)，自动更新，无需解压。
+
+也可以前往 [Releases](https://github.com/hhjjzmoon-coder/capybara-pet/releases/latest) 下载：
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
